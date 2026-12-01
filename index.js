@@ -6,6 +6,7 @@ const db = require('./database/db');
 const { log, logErr, errCode } = require('./utils/helpers');
 const adminHandler = require('./handlers/adminHandler');
 const userHandler = require('./handlers/userHandler');
+require('dns').setDefaultResultOrder('ipv4first');
 
 if (!config.BOT_TOKEN) {
   console.error('❌ BOT_TOKEN topilmadi. .env faylini tekshiring.');
